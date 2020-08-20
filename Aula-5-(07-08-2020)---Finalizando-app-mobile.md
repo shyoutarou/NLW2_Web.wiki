@@ -1,4 +1,6 @@
-## Conectando Mobile
+## CONECTANDO MOBILE
+
+### Conectando com a API
 
 Precisamos instalar novamente a biblioteca que facilita o consumo de API externas pela aplicação:
 yarn add axios
@@ -25,6 +27,7 @@ O IP que utilizamos é o disponibilizado pelo Metro Bundler abaixo que permite t
     <br>
 </h1>
 
+### Total de conexões
 
 Isso é necessário pois o localhost pode não ser acessível na rede, então é necessário utilizar o IP. Em um terminal paralelo, navegue até a pasta do servidor e inicie-o com o comando yarn start. Depois teste com o Insomnia a conexão:
  <h1 align="center">
@@ -41,6 +44,8 @@ A chamada da API na aplicação mobile é idêntica a da web.
     <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/conexoes.png" />
     <br>
 </h1>
+
+### Lista de professores
 
 Já nos componentes de filtro da página TeacherList, uma diferença é que invés de Onchange está se usando OnchangeText, mas isso porque, por razões de tempo, não foi implementado a caixa de seleção (ficando como um dos Desafios mais adiante).
  <h1 align="center">
@@ -78,7 +83,7 @@ Feito isso o método é idêntico ao do projeto web:
     <br>
 </h1> 
 
-## WhatsApp – Deep Linking
+## Contato via Whatsapp
 
 No botão do WhatsApp vamos aplicar uma técnica conhecida como “Deep Linking” onde uma aplicação abre outra aplicação. Grande parte de aplicação mobile tem um endereço URL em que é possível acessar pelo módulo do React Native Linking:
 
@@ -90,7 +95,7 @@ import { View, Image, Text, Linking, AsyncStorage } from 'react-native';
     <br>
 </h1> 
 
-## Favoritos – Armazenamento Interno
+## Adicionando e removendo favoritos
 
 Para armazenamento interno no mobile precisamos instalar um DB pelo:
 ```bash
@@ -120,6 +125,8 @@ O favoriteArray.push adiciona o item no Array de favorito, o splice remove o con
     <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/favoriteArray.png" />
     <br>
 </h1> 
+
+### Listando favoritos
 
 Na página TeacherList precisamos de uma variável constante de estado, para acompanhar as mudança no controle salvando a id do professor.
 
