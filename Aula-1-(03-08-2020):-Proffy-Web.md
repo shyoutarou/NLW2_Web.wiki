@@ -178,7 +178,7 @@ E escolha a opção `[A]ll - yes to all`.  Feche e abra o terminal novamente, em
 
 Caso retorne a versão do Yarn (acima de 1.0, abaixo de 2.0), a instalação ocorreu com sucesso.
 
-EXPO
+### EXPO
 
 O Expo é uma ferramenta utilizada no desenvolvimento mobile com React Native que permite o fácil acesso às API’s nativas do dispositivo sem precisar instalar qualquer dependência ou alterar código nativo. Apesar de cumprir esse papel muito bem, o Expo possui algumas desvantagens, principalmente para programadores que estão migrando de um estágio iniciante para intermediário com React Native e por isso vamos analisar todas vantagens do Expo e pontos negativos nesse post.
 
@@ -327,6 +327,8 @@ Depois da exclusão ocorre alguns erros de referências, mas e só excluí-los e
 - **BabelJS** é um transpiler de JavaScript que transpila novos recursos em padrões antigos. Com isso, os recursos podem ser executados em navegadores antigos e novos, sem complicações. Babeljs vem com uma ampla gama de recursos na forma de plug-ins, predefinições, polyfills, etc. Resumindo, Babeljs é um conjunto de ferramentas que possui todas as ferramentas necessárias disponíveis com ele e que ajuda os desenvolvedores a usar todos os recursos atuais disponíveis no ECMA Script e ainda não se preocupam como será suportado nos navegadores.
 - **Webpack** é um empacotador de módulo que empacota todos os módulos com dependências - js, estilos, imagens, etc. em ativos estáticos .js, .css, .jpg, .png, etc. Webpack vem com predefinições que ajudam na compilação na forma necessária. Por exemplo, a predefinição de reação que ajuda a obter a saída final na forma de reação, a predefinição es2015 ou env que ajuda a compilar o código em ES5 ou 6 ou 7, etc.
 
+### Criando estrutura da landing page
+
 As duas partes principal do projeto são a pasta public e src. No public encontra-se apenas o arquivo index.html foi deixada da seguinte forma:
 
 <h1 align="center">
@@ -356,6 +358,8 @@ import React from 'react';
     <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/importreact.png" />
     <br>
 </h1>
+
+### Estilizando landing page
 
 Crie uma pasta assets dentro de src e coloque a pasta imagens fornecida pelo treinamento. Criado pelo W3C o SVG (Scalable Vectorial Graphics) é nada mais que um arquivo XML que contém tags especificas para gerar uma imagem vetorizada na sua aplicação. Com tags bastante simples você consegue gerar imagens de alta qualidade vetorizadas que por mais que você altere as proporções na tela essa não perderá qualidade, por ser uma imagem vetorizada.
 
@@ -421,8 +425,11 @@ Repare que a referência de arquivos dentro da aplicação deve estar sempre pre
 
 
 Essa habilidade foi ativada no início da aula no arquivo settings.json com os parâmetros:
-- "emmet.syntaxProfiles": { "javascript": "jsx" },
-- "emmet.includeLanguages": { "javascript": "javascriptreact" },
+```bash
+"emmet.syntaxProfiles": { "javascript": "jsx" },
+"emmet.includeLanguages": { "javascript": "javascriptreact" },
+
+```
 
 	Se essas configurações não tiverem ativadas você pode ir por Workspace Settings
 
@@ -430,6 +437,8 @@ Essa habilidade foi ativada no início da aula no arquivo settings.json com os p
     <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/enableemett.png" />
     <br>
 </h1>
+
+### Configurando navegação do app
 
 Repare que as classes são definidas pelo atributo classname e não mais somente com o class. Isso por que o class é palavra reservada no React. Agora para navegar entre páginas temos que instalar:
 ```bash
@@ -502,8 +511,10 @@ Ao salvar e testar não está recarregando mais nada ao mudar de página. Esse �
 </h1>
 
 Um recurso interessante que foi ativado no settings.json no começo dessa aula com os parâmetros:
+```bash
 "javascript.suggest.autoImports": true,
 "typescript.suggest.autoImports": true,
+```
 
 Isso ativa a possibilidade de importar as referência de outros objetos enquanto estamos digitando ou clicando na palavra e teclando Ctrl + .(ponto)
 
@@ -511,6 +522,8 @@ Isso ativa a possibilidade de importar as referência de outros objetos enquanto
     <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/ctrlponto.png" />
     <br>
 </h1>
+
+### Estruturando listagem de professores
 
 Para criar um componente é o mesmo processo de criar as páginas:
 - Criar a pasta componentes
@@ -548,10 +561,13 @@ O props.children refere-se a um propriedade que todos os componentes possuem. E 
 
 
 <h1 align="center">
-    <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/childrenfilters.png" />
+    <img alt="Create Project" width="550" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/childrenfilters.png" />
     <br>
 </h1>
 
+### Estilizando listagem de professores
+
+### Criando componentes comuns (Teacher Item)
 
 Para a listagem dos professores foi criado um componente TeacherItem e feita a estilização como abaixo:
 
@@ -561,7 +577,7 @@ Para a listagem dos professores foi criado um componente TeacherItem e feita a e
 </h1>
 
 <h1 align="center">
-    <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/itemList.png" />
+    <img alt="Create Project" width="450" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/itemList.png" />
     <br>
 </h1>
 
