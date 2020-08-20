@@ -1,0 +1,8 @@
+- [INSTALAÇÕES](#instalações-node-e-npm)
+    - [Windows](#windows)
+    - [Shell](#escolhido-o-shell)
+    - [NPM](#npm)
+    - [Chocolatey](#chocolatey-opcional)
+    - [YARN](#yarn-1-opcional)
+    - [VS-Code](#visual-studio-code)
+- [CRIAR-PROJETO](#criar-projeto)
