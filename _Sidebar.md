@@ -1,4 +1,4 @@
-# Aula 1
+# [Aula 1](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-1-(03-08-2020):-Proffy-Web)
 - [INSTALAÇÕES](#instalações-node-e-npm)
     - [Windows](#windows)
     - [Shell](#escolhido-o-shell)
@@ -13,7 +13,7 @@
     - [Estruturando listagem de professores](#estruturando-listagem-de-professores)
     - [Estilizando listagem de professores](#estilizando-listagem-de-professores)
     - [Criando componentes comuns (Teacher Item)](#criando-componentes-comuns-(teacher-item))
-# Aula 2
+# [Aula 2](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-2-(04-08-2020):-Proffy-Server)
 - [FLUXO DESENVOLVIMENTO REACT](#fluxo-desenvolvimento-react)
     - [API (Application Programming Interface)](#api-application-programming-interface)
     - [REST (Representational State Transfer)](#rest-representational-state-transfer)
@@ -34,8 +34,9 @@
     - [Criação de aulas](#criação-de-aulas)
 - [ROTA PARA LISTAR AULAS](#rota-para-listar-aulas)
     - [Listagem de aulas](#listagem-de-aulas)
+    - [Criação e total de conexões](#criação-e-total-de-conexões)
 
-# Aula 3
+# [Aula 3](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-3-(05-08-2020):-Front-e-Back-End-Web)
 - [CADASTRO](#cadastro)
     - [Estruturando página de cadastro](#estruturando-página-de-cadastro)
     - [Estilizando página de cadastro](#estilizando-página-de-cadastro)
@@ -47,20 +48,18 @@
     - [Cadastro de novas aulas](#cadastro-de-novas-aulas)
     - [Listagem de professores](#listagem-de-professores)
 
-# Aula 4
+# [Aula 4](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-4-(06-08-2020)---Estruturando-app-mobile)
 
-4: Estruturando app mobile
-- Criando projeto com expo
-- Estruturando Landing Page
-- Estilizando Landing Page
-- Navegação da Landing Page
-- Página de "Dar aulas"
-- Páginas internas
-- Navegação em abas
-- Componente Page Header
+- [INTERFACE MOBILE](#interface-mobile)
+    - [Criando projeto com expo](#criando-projeto-com-expo)
+    - [Estruturando Landing Page](#estruturando-landing-page)
+    - [Estilizando Landing Page](#estilizando-landing-page)
+- [ROTA NO REACT NATIVE](#rota-no-react-native)
+    - [Navegação da Landing Page](#navegação-da-landing-page)
+    - [Navegação em abas](#navegação-em-abas)
+    - Componente Page Header
 
-# Aula 5
-Aula 5: Finalizando app mobile
+# [Aula 5](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-5-(07-08-2020)---Finalizando-app-mobile)
 - Lista de professores
 - Filtro de professores
 - Conectando com a API
