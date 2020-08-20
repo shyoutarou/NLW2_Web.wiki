@@ -1,5 +1,7 @@
 ## CADASTRO
 
+### Estruturando página de cadastro
+
 Voltamos ao projeto Front-End, na página Formulário de Cadastro da classe que ficou faltando da aula 1. Como já foi mencionado, é possível criar uma propriedade nula no componente.
 
 <h1 align="center">
@@ -17,6 +19,8 @@ Crie na pasta componentes uma pasta input com os arquivos padrão index.tsx e st
     <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/HTMLAttributes.png" />
     <br>
 </h1>
+
+### Estilizando página de cadastro
 
 Depois recorte e cole a css do input que estava no css da página TeacheList no css desse componente.
 
@@ -81,7 +85,7 @@ E na págima TeacherForm.tsx:
 Porém no Inspect >> Console indica que houve erro:
 
 <h1 align="center">
-    <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/comboboxerror.png" />
+    <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/comboxerror.png" />
     <br>
 </h1>
 
@@ -97,6 +101,8 @@ Isso por que não colocamos o key, que deve ser único para o primeiro elemento 
 ```
 
 ## CONCEITO DE ESTADOS
+
+### Preparando cadastro de horários
 
 	Sempre que precisar manipular um ação dentro de um componente cria-se um estado para manipular o valor. Com o React, diferente do Javascript, estamos criando uma interface declarativa. Principios React no [site](https://reactjs.org/):
 - **Declarativo**: O React facilita a criação de UIs interativas. Crie visualizações simples para cada estado do aplicativo e o React atualizará e renderizará com eficiência os componentes certos quando os dados forem alterados. Exibições declarativas tornam seu código mais previsível e mais fácil de depurar.
@@ -189,7 +195,7 @@ Porém ao adicionarmos itens aquele problema de key no mapa acontece, pois o ín
 
 ## INTEGRANDO BACK E FRONT
 
-### Get de dados
+### Carregando total de conexões na Landing
 
 	Pelo terminal, navegue até a pasta do projeto server e digite:
 ```bash
@@ -244,7 +250,7 @@ Se quiser que o useEffect atualizasse os valores a cada mudança e não apenas n
     <br>
 </h1>
 
-### POST no Formulário
+### Cadastro de novas aulas
 
 Na página de TeacherForm.tsx vamos adicionar nossas variáveis de Estado e inicialixa-las:
 
@@ -313,7 +319,7 @@ const history = useHistory();
     <br>
 </h1>
 
-### GET Lista de Classes
+### Listagem de professores
 
 A parte de filtragem é feita da mesma forma que foi feito do POST do formulário, mas até agora os items listados nesta tela TescherList.tsx estão na forma HARD-CODE, ou seja, estático e precisamos trocar por variáveis.
 
