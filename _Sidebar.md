@@ -7,52 +7,45 @@
     - [YARN](#yarn-1-opcional)
     - [VS-Code](#visual-studio-code)
 - [CRIAR-PROJETO](#criar-projeto)
-    - Criando estrutura da landing page
-    - Estilizando landing page
-    - Configurando navegação do app
-    - Estruturando listagem de professores
-    - Estilizando listagem de professores
-    - Criando componentes comuns (Teacher Item)
+    - [Criando estrutura da landing page](#criando-estrutura-da-landing-page)
+    - [Estilizando landing page](#estilizando-landing-page)
+    - [Configurando navegação do app](#configurando-navegação-do-app)
+    - [Estruturando listagem de professores](#estruturando-listagem-de-professores)
+    - [Estilizando listagem de professores](#estilizando-listagem-de-professores)
+    - [Criando componentes comuns (Teacher Item)](#criando-componentes-comuns-(teacher-item))
 # Aula 2
 - [FLUXO DESENVOLVIMENTO REACT](#fluxo-desenvolvimento-react)
     - [API (Application Programming Interface)](#api-application-programming-interface)
     - [REST (Representational State Transfer)](#rest-representational-state-transfer)
+- [CONFIGURANDO CONEXÃO COM O BANCO](#configurando-conexão-com-o-banco)
     - [Rotas, Recursos e Métodos HTTP](#rotas-recursos-e-métodos-http)
 - [PARÂMETROS](#parâmetros)
     - [RequestBody](#requestBody)
     - [Route Params](#route-params)
     - [Route Query](#route-query)
 - [CASOS DE USO](#casos-de-uso)
+    - [Identificando casos de uso](#identificando-casos-de-uso)
     - [Conexões](#conexões)
     - [Aulas/Classes](#aulas/classes)
 - [ROTA PARA CRIAR UMA AULA](#rota-para-criar-uma-aula)
-    - [Databases](#databases)
+    - [Criando tabelas no banco de dados](#criando-tabelas-no-banco-de-dados)
     - [Migrations](#migrations)
     - [Organizando Código](#organizando-código)
+    - [Criação de aulas](#criação-de-aulas)
 - [ROTA PARA LISTAR AULAS](#rota-para-listar-aulas)
-
-- Identificando casos de uso
-- Configurando conexão com o banco
-- Criando tabelas no banco de dados
-- Criação de aulas
-- Listagem de aulas
-- Criação e total de coneções
+    - [Listagem de aulas](#listagem-de-aulas)
 
 # Aula 3
 - [CADASTRO](#cadastro)
+    - [Estruturando página de cadastro](#estruturando-página-de-cadastro)
+    - [Estilizando página de cadastro](#estilizando-página-de-cadastro)
     - [TextArea e Caixa de Seleção](#textarea-e-caixa-de-seleção)
 - [CONCEITO DE ESTADOS](#conceito-de-estados)
+    - [Preparando cadastro de horários](#preparando-cadastro-de-horários)
 - [INTEGRANDO BACK E FRONT](#integrando-back-e-front)
-    - [GET de Dados](#get-de-dados)
-    - [POST no Formulário](#post-no-formulario)
-    - [GET Lista de Classes](#get-lista-de-classes)
-
-- Estruturando página de cadastro
-- Estilizando página de cadastro
-- Preparando cadastro de horários
-- Carregando total de conexões na Landing
-- Cadastro de novas aulas
-- Listagem de professores
+    - [Carregando total de conexões na Landing](#carregando-total-de-conexões-na-landing)
+    - [Cadastro de novas aulas](#cadastro-de-novas-aulas)
+    - [Listagem de professores](#listagem-de-professores)
 
 # Aula 4
 
