@@ -61,7 +61,7 @@
 
 # [Aula 5](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-5-(07-08-2020)---Finalizando-app-mobile)
 
-- [CONECTANDO MOBILE](#rota-no-react-native)
+- [CONECTANDO MOBILE](#conectando-mobile)
     - [Conectando com a API](#conectando-com-a-api)
     - [Total de conexões](#ntotal-de-conexões)
     - [Lista de professores](#lista-de-professores)
