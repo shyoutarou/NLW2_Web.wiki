@@ -324,7 +324,7 @@ const history = useHistory();
 A parte de filtragem é feita da mesma forma que foi feito do POST do formulário, mas até agora os items listados nesta tela TescherList.tsx estão na forma HARD-CODE, ou seja, estático e precisamos trocar por variáveis.
 
 <h1 align="center">
-    <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/listhardcode.png" />
+    <img alt="Create Project" width="600" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/listhardcode.png" />
     <br>
 </h1>
 
@@ -357,7 +357,7 @@ Por fim, alteramos a página TeacherList.tsx para ficar assim:
 Ao realizar a filtragem:
 
 <h1 align="center">
-    <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/eliasgab.png" />
+    <img alt="Create Project" width="500" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/eliasgab.png" />
     <br>
 </h1>
 
