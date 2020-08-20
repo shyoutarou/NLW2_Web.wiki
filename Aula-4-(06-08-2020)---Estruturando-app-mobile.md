@@ -1,5 +1,7 @@
 ## Interface Mobile
 
+### Criando projeto com expo
+
 Para o desenvolvimento mobile iremos utilizar a biblioteca expo, para criar o projeto mobile digite no PowerShell:
 
 ```bash
@@ -132,13 +134,17 @@ Para testar no emulador podemos ver o vídeo do link antes pra saber como instal
 O expo pode dar muitos problemas de configuração, tem limitações de proxy e Firewall, mas dá pra consultar alguns deles em:
 [expo-common-issues](https://github.com/Rocketseat/expo-common-issues)
 
-Como podemos ver a estrutura do programa mobile e igual a da Web: JSX (Javascript + XML) e funções retornando Elementos gráficos com componentes utilizando os estados e propiedades. Porém estes elementos não são HTML puro e sim componentes pré-criados pela biblioteca do Native (StyleSheet, Text, View) e todos elementos tem display flex por padrão. O css também não existe (classes, ids) e nem herança de estilos. Cria-se um estilo particular e identificado por elemento. Não há parte de animações, nem gradientes, grid tem que fazer na unha.
+### Estruturando Landing Page
+
+Como podemos ver a estrutura do programa mobile e igual a da Web: JSX (Javascript + XML) e funções retornando Elementos gráficos com componentes utilizando os estados e propiedades. Porém estes elementos não são HTML puro e sim componentes pré-criados pela biblioteca do Native (StyleSheet, Text, View) e todos elementos tem display flex por padrão. 
  <h1 align="center">
     <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/stylesmobile.png" />
     <br>
 </h1>
 
-A única exceção de herança de estilo é quando se coloca componentes Text aninhados como abaico:
+### Estilizando Landing Page
+
+O css também não existe (classes, ids) e nem herança de estilos. Cria-se um estilo particular e identificado por elemento. Não há parte de animações, nem gradientes, grid tem que fazer na unha. A única exceção de herança de estilo é quando se coloca componentes Text aninhados como abaico:
   <h1 align="center">
     <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/textstyle.png" />
     <br>
@@ -206,6 +212,7 @@ E aplicando nos botões ficaria como abaixo. Repare que o style recebe um array 
 
 ### Rota no React Native
 
+Navegação da Landing Page
 Para navegar vamos instalar a biblioteca React Native digitando:
 ```bash
 yarn add @react-navigation/native OU npm install @react-navigation/native
