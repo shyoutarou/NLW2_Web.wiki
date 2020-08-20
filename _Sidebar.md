@@ -24,3 +24,11 @@
     - [Migrations](#migrations)
     - [Organizando Código](#organizando-código)
 - [ROTA PARA LISTAR AULAS](#rota-para-listar-aulas)
+# Aula 3
+- [CADASTRO](#cadastro)
+    - [TextArea e Caixa de Seleção](#textarea-e-caixa-de-seleção)
+- [CONCEITO DE ESTADOS](#conceito-de-estados)
+- [INTEGRANDO BACK E FRONT](#integrando-back-e-front)
+    - [### GET de Dados](#get-de-dados)
+    - [POST no Formulário](#post-no-formulario)
+    - [GET Lista de Classes](#get-lista-de-classes)
