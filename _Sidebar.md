@@ -60,11 +60,13 @@
     - Componente Page Header
 
 # [Aula 5](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-5-(07-08-2020)---Finalizando-app-mobile)
-- Lista de professores
-- Filtro de professores
-- Conectando com a API
-    - Total de conexões
-    - Lista de professores
-- Contato via Whatsapp
-- Adicionando e removendo favoritos
-- Listando favoritos
+
+- [CONECTANDO MOBILE](#rota-no-react-native)
+    - [Conectando com a API](#conectando-com-a-api)
+    - [Total de conexões](#ntotal-de-conexões)
+    - [Lista de professores](#lista-de-professores)
+    - [Contato via Whatsapp](#contato-via-whatsapp)
+    - [Adicionando e removendo favoritos](#adicionando-e-removendo-favoritos)
+    - [Listando favoritos](#listando-favoritos)
+
+
