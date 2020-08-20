@@ -30,6 +30,14 @@
     - [Migrations](#migrations)
     - [Organizando Código](#organizando-código)
 - [ROTA PARA LISTAR AULAS](#rota-para-listar-aulas)
+
+- Identificando casos de uso
+- Configurando conexão com o banco
+- Criando tabelas no banco de dados
+- Criação de aulas
+- Listagem de aulas
+- Criação e total de coneções
+
 # Aula 3
 - [CADASTRO](#cadastro)
     - [TextArea e Caixa de Seleção](#textarea-e-caixa-de-seleção)
@@ -38,3 +46,33 @@
     - [GET de Dados](#get-de-dados)
     - [POST no Formulário](#post-no-formulario)
     - [GET Lista de Classes](#get-lista-de-classes)
+
+- Estruturando página de cadastro
+- Estilizando página de cadastro
+- Preparando cadastro de horários
+- Carregando total de conexões na Landing
+- Cadastro de novas aulas
+- Listagem de professores
+
+# Aula 4
+
+4: Estruturando app mobile
+- Criando projeto com expo
+- Estruturando Landing Page
+- Estilizando Landing Page
+- Navegação da Landing Page
+- Página de "Dar aulas"
+- Páginas internas
+- Navegação em abas
+- Componente Page Header
+
+# Aula 5
+Aula 5: Finalizando app mobile
+- Lista de professores
+- Filtro de professores
+- Conectando com a API
+    - Total de conexões
+    - Lista de professores
+- Contato via Whatsapp
+- Adicionando e removendo favoritos
+- Listando favoritos
