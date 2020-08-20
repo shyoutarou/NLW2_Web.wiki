@@ -395,8 +395,6 @@ No terminal retorna
 
 ### Criando tabelas no banco de dados
 
-### Databases
-
 - Instalar 
     - knex (Query-Builer, escreve comando SQL em Javascript) 
     - sqlite3 (driver para que o Node consiga se conectar ao sqlite)
