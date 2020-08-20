@@ -210,9 +210,10 @@ E aplicando nos botões ficaria como abaixo. Repare que o style recebe um array 
     <br>
 </h1>
 
-### Rota no React Native
+## ROTA NO REACT NATIVE
 
-Navegação da Landing Page
+### Navegação da Landing Page
+
 Para navegar vamos instalar a biblioteca React Native digitando:
 ```bash
 yarn add @react-navigation/native OU npm install @react-navigation/native
@@ -234,9 +235,9 @@ expo install react-native-gesture-handler react-native-reanimated react-native-s
 
 A 3 tipos principais de navegação React:
 
-- Em Stack/Pilha: A mais utilizada, que para cada clique ou uma ação de navegação, ela vai sendo salva em uma pilha, e as rotas são empilheiradas, você pode voltar sempre para o estado anterior. 
-- Em BottomTabs: Com um menu de abas na parte inferior da tela.
-- Em Drawer: Pelo menu hambúrguer.
+- Em **Stack/Pilha**: A mais utilizada, que para cada clique ou uma ação de navegação, ela vai sendo salva em uma pilha, e as rotas são empilheiradas, você pode voltar sempre para o estado anterior. 
+- Em **BottomTabs**: Com um menu de abas na parte inferior da tela.
+- Em **Drawer**: Pelo menu hambúrguer.
 
 Precisamos instalar então a navegação stack e bottomtabs:
 
@@ -255,6 +256,8 @@ yarn add @react-navigation/bottom-tabs
     <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/bottom-tabs.png" />
     <br>
 </h1>
+
+### Navegação em abas
 
 Criamos então uma pasta routes dentro de src e criamos duas páginas AppStack.tsx e StudyTabs.tsx uma pra cada tipo de navegação. A AppStack.tsx conterá as chamadas das páginas sem Tabs Landing e GiveClasses e a página com as Tabs StudyTabs. E por fim, nosso AppStack tem retornar um NavigationContainer contendo as telas(Screen) conforme a documentação.
    <h1 align="center">
