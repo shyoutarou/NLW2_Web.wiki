@@ -1,15 +1,3 @@
-[Voltar as README.md](README.md)
-
-## 📌 Index
-- [INSTALAÇÕES](#instalações-node-e-npm)
-    - [Windows](#windows)
-    - [Shell](#escolhido-o-shell)
-    - [NPM](#npm)
-    - [Chocolatey](#chocolatey-opcional)
-    - [YARN](#yarn-1-opcional)
-    - [VS-Code](#visual-studio-code)
-- [CRIAR-PROJETO](#criar-projeto)
-
 ## INSTALAÇÕES - Node E NPM 
 
 O primeiro passo para podermos utilizar a Omnistack (Node.js, ReactJS e React Native) é instalar o Node.js, que vem acompanhado do NPM. Para visualizar o site do Node.js e suas versões:
@@ -577,8 +565,5 @@ Para a listagem dos professores foi criado um componente TeacherItem e feita a e
     <br>
 </h1>
 
-
 - [Continuar com a Aula 2](Aula02.md)
-- [Voltar ao README.md](README.md)
-    
 
