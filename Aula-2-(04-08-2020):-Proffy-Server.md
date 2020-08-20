@@ -23,9 +23,9 @@ O HTTP é o principal protocolo de comunicação para sistemas Web, existente h�
 
 Estas sugestões permitiram o uso do HTTP de uma forma muito mais próxima da nossa realidade, dando sentido às requisições HTTP. Para melhor compreensão, veja os exemplos abaixo (requisições em formatos fictícios):
 
-- **GET** http://www.meusite.com/usuarios
-- **DELETE** http://www.meusite.com/usuarios/jackson
-- **POST** http://www.meusite.com/usuarios �data {nome: joaquim}
+- **GET** [http://www.meusite.com/usuarios]
+- **DELETE** [http://www.meusite.com/usuarios/jackson]
+- **POST** [http://www.meusite.com/usuarios?data {nome: joaquim}]
 
 
 Pela simples leitura  é possível inferir que no primeiro caso estamos pegando (GET) todos os usuários do site, ou seja, teremos uma lista de todos os usuários que estão cadastrados no sistema/site. Já, no segundo caso, estamos apagando (DELETE) o usuário Jackson. No último exemplo, estamos usando o método POST, em que percebemos o envio de dados extras para cadastrar um novo usuário.
@@ -38,6 +38,8 @@ Existe uma certa confusão quanto aos termos REST e RESTful. Entretanto, ambos r
 
 - **REST**: conjunto de princípios de arquitetura
 - **RESTful**: capacidade de determinado sistema aplicar os princípios de REST.
+
+### Configurando conexão com o banco
 
 Iremos agora criar uma Web API REST. Crie uma pasta server, abra o PowerShell. Para iniciar um projeto, entre na pasta onde o projeto será criado e dê o comando:
 
@@ -113,7 +115,7 @@ No script do   iremos inserir algumas flags e ficará assim:
             src/server.ts",
    },
 ```
-- **transpile-only** Converte Javacript para Typescript, não verifica se tem erros, acelara desenvolvimento
+- **transpile-only** Converte Javacript para Typescript, não verifica se tem erros, acelera o desenvolvimento
 - **ignore-watch** Não converte código dentro da pasta node_modules
 - **respawn** Funcionamento de, se alterar o código, faz um restart e continua rodando. Só sai se der Crtl+C
 
@@ -212,7 +214,7 @@ app.listen(3333);
 Para visualizarmos melhor os resultados podemos instalar um plugin no navegador Chrome, JSON Viewer:
 
 <h1 align="center">
-    <img alt="Missing Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/JSONViewer.png" />
+    <img alt="Missing Image" width="700" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/JSONViewer.png" />
     <br>
 </h1>
 
@@ -226,7 +228,7 @@ Para visualizarmos melhor os resultados podemos instalar um plugin no navegador 
 ## Rotas, Recursos e Métodos HTTP
 
 Cada endereço é uma rota (Ex.: http://localhost:3333/users ou http://localhost:3333/contact). O recurso é qualquer coisa que vem depois da URL base, ou seja, /users e /contact são os recursos. Os métodos HTTP de uma API mais comuns são o GET, POST, PUT e DELETE responsáveis pelas operações de CRUD. Como o pacote express que estamos utilizando parece ter limitações(???) quanto as outras requisições que não seja GET vamos utilizar outra ferramenta: O Insomnia Core. E vamo criar um Worksapace para o NLW.
-Insonmnia (https://insomnia.rest/download/)
+[Insonmnia](https://insomnia.rest/download/)
 
 <h1 align="center">
     <img alt="Missing Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/insomniacreate.png" />
@@ -349,8 +351,9 @@ No terminal retorna
     <br>
 </h1>
 
-
 ## CASOS DE USO
+
+### Identificando casos de uso
 
 	Identificando acessos de Back-End pelo layout Front-End:
 
@@ -389,6 +392,8 @@ No terminal retorna
 </h1>
 
 ## ROTA PARA CRIAR UMA AULA
+
+### Criando tabelas no banco de dados
 
 ### Databases
 
@@ -447,7 +452,7 @@ Poderíamos utilizar um comando knex que cria a Migrations tudo em Javascript (?
 - **Up**: Executa o especificado (pelo parâmetro config.name) ou a próxima migração cronológica que ainda não foi executada.
 - **Down**: Desfaz o especificado (pelo parâmetro config.name) ou a última migração que foi danificada
 
-Para maiores informações de implementação desses objetos pode ser obtida na documentação oficial [aqui] (http://knexjs.org/#Migrations-API)
+Para maiores informações de implementação desses objetos pode ser obtida na documentação oficial [Migrations-API](http://knexjs.org/#Migrations-API)
 
 Rodando o comando adaptado para criar a tabela de usuários:
 ```bash
@@ -508,8 +513,9 @@ Ao enviar temos a resposta no terminal:
     <br>
 </h1>
 
+### Criação de aulas
 
-Agora altramos os dados do objeto para cadastrar uma classe:
+Agora alteramos os dados do objeto para cadastrar uma classe:
 ```bash
 {
 	"name": "Shyoutaou Shyou",
@@ -575,8 +581,10 @@ catch (error)
 ```
 
 ## ROTA PARA LISTAR AULAS
-	
- Foi feito um refatoramento de código, retirando tudo que estava em route.ts (que gravava no BD) e deixado somente o que é relativo a rotas neste arquivo. Repare que já foi adicionado a rota do método GET que será usado na página de filtragem.
+
+### Listagem de aulas
+
+Foi feito um refatoramento de código, retirando tudo que estava em route.ts (que gravava no BD) e deixado somente o que é relativo a rotas neste arquivo. Repare que já foi adicionado a rota do método GET que será usado na página de filtragem.
 
 <h1 align="center">
     <img alt="Missing Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/listpage.png" />
