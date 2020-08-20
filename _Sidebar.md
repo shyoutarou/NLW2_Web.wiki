@@ -7,6 +7,12 @@
     - [YARN](#yarn-1-opcional)
     - [VS-Code](#visual-studio-code)
 - [CRIAR-PROJETO](#criar-projeto)
+    - Criando estrutura da landing page
+    - Estilizando landing page
+    - Configurando navegação do app
+    - Estruturando listagem de professores
+    - Estilizando listagem de professores
+    - Criando componentes comuns (Teacher Item)
 # Aula 2
 - [FLUXO DESENVOLVIMENTO REACT](#fluxo-desenvolvimento-react)
     - [API (Application Programming Interface)](#api-application-programming-interface)
