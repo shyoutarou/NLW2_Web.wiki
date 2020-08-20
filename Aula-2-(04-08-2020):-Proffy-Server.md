@@ -39,7 +39,7 @@ Existe uma certa confusão quanto aos termos REST e RESTful. Entretanto, ambos r
 - **REST**: conjunto de princípios de arquitetura
 - **RESTful**: capacidade de determinado sistema aplicar os princípios de REST.
 
-### Configurando conexão com o banco
+### CONFIGURANDO CONEXÃO COM O BANCO
 
 Iremos agora criar uma Web API REST. Crie uma pasta server, abra o PowerShell. Para iniciar um projeto, entre na pasta onde o projeto será criado e dê o comando:
 
