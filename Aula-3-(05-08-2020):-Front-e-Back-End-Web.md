@@ -366,11 +366,11 @@ Por fim, temos que ativar o botão de contato do Whatsapp que utilizará o proce
 Com o recurso conversa em um clique, você pode iniciar uma conversa com alguém cujo número de telefone não está salvo na sua lista de contatos. Desde que você saiba o número de telefone dessa pessoa e que ela tenha uma conta do WhatsApp ativa, você poderá criar um link que permite iniciar uma conversa entre vocês. Ao clicar nesse link, a conversa com essa pessoa será criada automaticamente. A conversa em um clique funciona no seu celular e no WhatsApp Web.
 Criar seu link
 
-Utilize https://wa.me/<número> e insira seu número de telefone em formato internacional completo no lugar de <número>. Não é necessário adicionar zero à frente do número, parênteses nem travessões ao inserir o número de telefone em formato internacional.
+Utilize [https://wa.me/<número>] e insira seu número de telefone em formato internacional completo no lugar de <número>. Não é necessário adicionar zero à frente do número, parênteses nem travessões ao inserir o número de telefone em formato internacional.
 
 Exemplos:
-- Correto: https://wa.me/552196312XXXX
-- Incorreto: https://wa.me/+55(021)96312-XXXX
+- Correto: [https://wa.me/552196312XXXX]
+- Incorreto: [https://wa.me/+55(021)96312-XXXX]
 
 Ao clicar no botão:
 
