@@ -514,21 +514,58 @@ Ao enviar temos a resposta no terminal:
 ### Criação de aulas
 
 Agora alteramos os dados do objeto para cadastrar uma classe:
+
+
+### GET
+
+**'/classes'**: Retorna todas as aulas cadastradas na aplicação. Requer três filtros.
+
+- Parâmetros: Matéria, dia da semana e horário que a aula deve ser lecionada, no seguinte formato:
+
+  {
+    subject: STRING - Matéria de interesse
+    weekday: NUMBER - Dia da semana, em número inteiro de 0 a 6.
+    time: STRING - Horário de interesse, no formato "HH:MM"
+  }
+
+- Retorno: Um vetor de objetos. Cada objeto tem o seguinte formato:
+
 ```bash
-{
-	"name": "Shyoutaou Shyou",
-	"avatar": "https://image",
-	"whatsapp":"999999999",
-	"bio": "Software developer, whose likes to be in tune with the technology flow.",
-	"subject": "Mathematic",
-	"cost": 250,
-	"schedule": [
-		{"week_day": 1, "from": "8:08", "to": "12:00"},
-		{"week_day": 3, "from": "10:08", "to": "18:00"},
-		{"week_day": 4, "from": "8:08", "to": "12:00"}
-	]
-}
+  {
+    id: INT - Identificador da aula
+    user_id: INT - Identificador do professor
+    name: STRING - O nome do professor
+    avatar: STRING - URL da imagem do professor
+    bio: STRING - Breve descrição do professor
+    whatsapp: STRING - Número de whatsapp do professor
+    subject: STRING - A matéria lecionada
+    cost: INT - Valor hora da aula.
+  }
 ```
+### POST
+
+**'/classes'**: Cria uma nova aula, cadastrando também o professor.
+
+- Corpo da Requisição: As informações da aula:
+
+```bash
+  {
+    name: STRING - O nome do professor
+    avatar: STRING - URL da imagem do professor
+    bio: STRING - Breve descrição do professor
+    whatsapp: STRING - Número de whatsapp do professor
+    subject: STRING - A matéria a ser lecionada
+    cost: INT - Valor hora da aula.
+    schedule: ARRAY - Um vetor de horários disponíveis para a aula, no seguinte formato:
+        {
+            weekday: INT - Dia da semana, em número inteiro de 0 a 6.
+            from: STRING - Horário de início da aula, no formato "HH:MM".
+            to: STRING - Horário de término da aula, no formato "HH:MM".
+        }
+  }
+```
+
+- Retorno: Código 201 de criação.
 
 Fazemos as alterações abaixo no arquivo routes.ts para testar a gravação n tabela users:
 
