@@ -1,5 +1,12 @@
 ## CADASTRO
 
+As seguintes bibliotecas foram utilizadas na aplicação:
+
+    - **Express.js**: Express é o framework utilizado para construir a aplicação, desde infraestrutura básica como gerenciamento de rotas, até cabeçalhos e middlewares.
+    - **Cors.js**: Este é um middleware para express que abstrai as configurações de Cross-Origin Resource Sharing, fazendo com que em vez de mexer diretamente nos cabeçalos das requisições, você possa passar os endereços dos clientes autorizados e deixar o middleware fazer seu trabalho.
+    - **Knex**: Um construtor de queries SQL para Node.js, o Knex é utilizado para criar e gerenciar o nosso banco de dados relacional.
+    - **SQLite**: Uma forma simples e fácil de criar uma base de dados na aplicação, o SQLite permite criar um banco SQL dentro de um pequeno arquivo binário, e gerenciá-lo localmente. Perfeito para aplicações pequenas e/ou de teste, como esta.
+
 ### Estruturando página de cadastro
 
 Voltamos ao projeto Front-End, na página Formulário de Cadastro da classe que ficou faltando da aula 1. Como já foi mencionado, é possível criar uma propriedade nula no componente.
