@@ -34,6 +34,7 @@
     - [Criação de aulas](#criação-de-aulas)
 - [ROTA PARA LISTAR AULAS](#rota-para-listar-aulas)
     - [Listagem de aulas](#listagem-de-aulas)
+- [ROTA LISTAR O TOTAL DE CONEXÕES REALIZADAS](#rota-listar-o-total-de-conexões-realizadas)
     - [Criação e total de conexões](#criação-e-total-de-conexões)
 
 # [Aula 3](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-3-(05-08-2020):-Front-e-Back-End-Web)
