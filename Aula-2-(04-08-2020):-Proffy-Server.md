@@ -635,7 +635,33 @@ yarn add cors
 
 ## ROTA LISTAR O TOTAL DE CONEXÕES REALIZADAS 
 
-	Para a criação de uma conexão, foi criado uma função do ConnectionCOntroler que insere o id do usuário na tab ela connections: 
+	Para a criação de uma conexão, foi criado uma função do ConnectionCOntroler que insere o id do usuário na tabela connections: 
+
+### GET
+
+**'/connections'**: Retorna o total de possíveis conexões já realizadas pela plataforma.
+
+- Parâmetros: Nenhum.
+- Retorno: Um objeto com o total de conexões, no seguinte formato:
+
+```bash
+  {
+    total: NUMBER - Total de conexões realizadas.
+  }
+```
+
+### POST
+
+**'/connections'**: Cria uma nova conexão.
+
+- Corpo: O identificador do professor a ser contactado:
+
+```bash
+  {
+    user_id: STRING - Identificador do professor
+  }
+```
+- Retorno: Código 201 de criação efetuada.
 
 <h1 align="center">
     <img alt="Missing Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/createconnections.png" />
