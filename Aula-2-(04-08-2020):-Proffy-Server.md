@@ -635,7 +635,7 @@ yarn add cors
 
 ## ROTA LISTAR O TOTAL DE CONEXÕES REALIZADAS 
 
-	Para a criação de uma conexão, foi criado uma função do ConnectionCOntroler que insere o id do usuário na tabela connections: 
+Para a criação de uma conexão, foi criado um arquivo ConnectionControler.ts e adicionadas duas funções, uma GET e outra. A POST somente insere o id do usuário na tabela connections: 
 
 ### GET
 
@@ -675,7 +675,7 @@ E para pegarmos as conexões fazemos um count de todos os registros da tabela. N
     <br>
 </h1>
 
-No arquivo routes.ts incluímos a importação do ConnectionsController e adicionamos as novas rotas. Note que foi criado uma rota GET e outra POST.
+No arquivo routes.ts incluímos a importação do ConnectionsController e adicionamos as novas rotas GET e outra POST.
 
 <h1 align="center">
     <img alt="Missing Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routesconnections.png" />
