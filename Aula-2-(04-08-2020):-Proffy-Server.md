@@ -633,5 +633,44 @@ yarn add cors
     <br>
 </h1>
 
+## ROTA LISTAR O TOTAL DE CONEXÕES REALIZADAS 
+
+	Para a criação de uma conexão, foi criado uma função do ConnectionCOntroler que insere o id do usuário na tab ela connections: 
+
+<h1 align="center">
+    <img alt="Missing Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/createconnections.png" />
+    <br>
+</h1>
+
+E para pegarmos as conexões fazemos um count de todos os registros da tabela. No retorno é feito uma desestruturação dos da primeira posição do array:
+
+<h1 align="center">
+    <img alt="Missing Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/listconnections.png" />
+    <br>
+</h1>
+
+No arquivo routes.ts incluímos a importação do ConnectionsController e adicionamos as novas rotas. Note que foi criado uma rota GET e outra POST.
+
+<h1 align="center">
+    <img alt="Missing Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routesconnections.png" />
+    <br>
+</h1>
+
+Foi feita uma correção no arquivo de criação da tabela connections no campo da data de criação do registro:
+
+<h1 align="center">
+    <img alt="Missing Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/timestamp.png" />
+    <br>
+</h1>
+
+No Insomnia foi dado uma dica de sempre criarmo pastas para separarmos em categorias os nossos Requests:
+
+<h1 align="center">
+    <img alt="Missing Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/insomniafolders.png" />
+    <br>
+</h1>
+
+Foi criado a Request GET para recuperar o número de conexões e no POST de criação precisou criar no corpo da Requisição o parâmetro user_id.
+
 
     
