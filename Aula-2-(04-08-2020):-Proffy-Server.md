@@ -39,6 +39,14 @@ Existe uma certa confusão quanto aos termos REST e RESTful. Entretanto, ambos r
 - **REST**: conjunto de princípios de arquitetura
 - **RESTful**: capacidade de determinado sistema aplicar os princípios de REST.
 
+### REST API do Proffy
+
+Esta API tem como objetivo cadastrar e listar os professores, com suas determinadas aulas, e também registrar e mostrar o total de possíveis conexões realizadas entre professores e alunos.
+
+Através da API, é possível cadastrar novas aulas, contendo informações como a matéria a ser lecionada e os horários disponíveis, e então checar se uma matéria que você tem interesse está disponível em um determinado dia e horário.
+
+Também é possível registrar conexões entre alunos e professores, e checar o total destas conexões.
+
 ### CONFIGURANDO CONEXÃO COM O BANCO
 
 Iremos agora criar uma Web API REST. Crie uma pasta server, abra o PowerShell. Para iniciar um projeto, entre na pasta onde o projeto será criado e dê o comando:
