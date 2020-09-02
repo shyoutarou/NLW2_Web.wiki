@@ -137,6 +137,10 @@ const [favorites, setFavorites] = useState<number[]>([]);
     <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/TeacherList.png" />
     <br>
 </h1> 
+
+- [Voltar a Aula 4](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-4-(06-08-2020)---Estruturando-app-mobile)
+- [Voltar a Wiki Home](https://github.com/shyoutarou/NLW2_Web/wiki)
+    
  
 
 
