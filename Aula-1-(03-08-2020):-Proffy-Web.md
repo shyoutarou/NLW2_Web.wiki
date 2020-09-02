@@ -553,5 +553,7 @@ Para a listagem dos professores foi criado um componente TeacherItem e feita a e
     <br>
 </h1>
 
-- [Continuar com a Aula 2](Aula02.md)
+- [Continuar com a Aula 2](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-2-(04-08-2020):-Proffy-Server)
+- [Voltar a Wiki Home](https://github.com/shyoutarou/NLW2_Web/wiki)
+    
 
