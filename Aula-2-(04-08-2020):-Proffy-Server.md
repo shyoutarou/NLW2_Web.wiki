@@ -743,5 +743,8 @@ No Insomnia foi dado uma dica de sempre criarmo pastas para separarmos em catego
 
 Foi criado a Request GET para recuperar o número de conexões e no POST de criação precisou criar no corpo da Requisição o parâmetro user_id.
 
-
+- [Voltar a Aula 1](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-1-(03-08-2020):-Proffy-Web)
+- [Continuar a Aula 3](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-3-(05-08-2020):-Front-e-Back-End-Web)
+- [Voltar a Wiki Home](https://github.com/shyoutarou/NLW2_Web/wiki)
+    
     
