@@ -171,6 +171,21 @@ Repare que sempre que usarmos map na tela, tem que setar a propriedade key.
     <br>
 </h1>
 
+Sempre que adicionarmos novos itens, um problema de key no mapa acontece, pois o índice inicial 0 é repetitdo para cada elemento incluso. 
+
+<h1 align="center">
+    <img alt="Create Project" src=".github/comboerroragain.png" />
+    <br>
+</h1>
+
+Para resolver isso, setamos o key para o index, que é incremental a cada elemento criado:
+
+<h1 align="center">
+    <img alt="Create Project" src=".github/keyindex.png" />
+    <br>
+</h1>
+
+
  Para ativar o estados no React, precisamos importar o módulo, e alterar o array para que aceite os estados, assim:
 
 <h1 align="center">
@@ -223,13 +238,6 @@ Irá fazer a comparação if (index === position) e, sendo 0 === 0, retorna um o
 
 <h1 align="center">
     <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/inserthorario.png" />
-    <br>
-</h1>
-
-Porém ao adicionarmos itens aquele problema de key no mapa acontece, pois o índice inicial 0 é repetitdo para cada elemento incluso. É um Issue que precisa ser corrigido.
-
-<h1 align="center">
-    <img alt="Create Project" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/comboerroragain.png" />
     <br>
 </h1>
 
