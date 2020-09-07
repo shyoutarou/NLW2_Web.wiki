@@ -1,52 +1,47 @@
-<details>
- <summary>Videos Youtube</summary>
-
-Trilha OmniStack
-- [Trilha OmniStack Aula 1](https://www.youtube.com/watch?v=AC7fGkJRYNw)
+### Videos Youtube
+2. Trilha OmniStack
 - [Trilha OmniStack Aula 2](https://www.youtube.com/watch?v=TjUO72eAtog)
-- [Trilha OmniStack Aula 3](https://www.youtube.com/watch?v=ytVJxv0OPEA)
+- [Trilha OmniStack Aula 4](https://www.youtube.com/watch?v=_sZzCcf87j0)
+- [Trilha OmniStack Aula 5](https://www.youtube.com/watch?v=EvRAXJuQrFE)
 
-</details>
 
-<details>
- <summary>Wikis</summary>
+### Wikis
 
-- [Aula 1](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-1-(03-08-2020):-Proffy-Web)
+Resumo dos últimos dias da NLW da Rocketseat.
+
+[Wiki Home](https://github.com/shyoutarou/NLW2_Web/wiki)
 - [Aula 2](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-2-(04-08-2020):-Proffy-Server)
-- [Aula 3](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-3-(05-08-2020):-Front-e-Back-End-Web)
+- [Aula 4](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-4-(06-08-2020)---Estruturando-app-mobile)
+- [Aula 5](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-5-(07-08-2020)---Finalizando-app-mobile)
 
-</details>
+### GitHub Pages
 
-<details>
- <summary>GitHub Pages</summary>
+- [GitHub Pages: Mobile](https://shyoutarou.github.io/NLW2_Mobile/)
+- [GitHub Pages Web](https://shyoutarou.github.io/NLW2_Web/)
 
-- [Web](https://shyoutarou.github.io/NLW2_Web/)
-- [Mobile](https://shyoutarou.github.io/NLW2_Mobile/)
 
-</details>
 
 ## Interface Mobile
 
-### Criando projeto com expo
-
 Para o desenvolvimento mobile iremos utilizar a biblioteca expo, para criar o projeto mobile digite no PowerShell:
 
-```bash
+```typescript
 expo init mobile
 ```
 E escolha a opção:
 
-```bash
+```typescript
 blank (TypeScript)    same as blank but with TypeScript configuration
 ```
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/typesciptconfig.png" />
-    
 </h1>
+
+
 
 Quando criamos um projeto React Native que não seja pelo Expo, é possível iniciar um projeto React Native com Typescript, executando o comando:
 
-```bash
+```typescript
 npx react-native init authrn --template react-native-template-typescript
 ```
  
@@ -58,35 +53,32 @@ Com npx ele busca o pacote na web instala na sua máquina na versão mais atuali
 
 Repare principalmente que o projeto expo não tem as pasta android e ios. No projeto criado pelo npm, ao querer depurar o app pelo emulador é necessário, para instalação do app no emulador, emitir o comando:
 
-```bash
+```typescript
 npx react-native run-android
 ```
 
 Como no projeto expo não existe a pasta android, acontece o seguinte erro:
  <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/androiderro.png" />
-    
 </h1>
 
-```bash
+```typescript
 error Android project not found. Are you sure this is a React Native project? If your Android files are located in a non-standard location (e.g. not inside 'android' folder), consider setting `project.android.sourceDir` option to point to a new location. Run CLI with --verbose flag for more details.
 ```
 
 Ao pesquisar na Internet sobre o problema vai levar a vários tópicos que vão indicar para atualizar o react-native, o que vai levar a outra sucessão de erros:
-  <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/sucessaoerros.png" />
-    
 </h1>
 
 No projeto Expo, que faz a interface com o navegador é o Metro Builder pelo navegador, e é ele que oferece as opções de depuração da aplicação. Porém para dispositivos físicos, aparentemente, não diferenças no desenvolvimento.
-  <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/MetroBuilder.png" />
-    
 </h1>
 
 Dentro da pasta do projeto digite:
 
-```bash
+```typescript
 yarn add expo OU npm install expo
 ```
   <h1 align="center">
@@ -95,10 +87,10 @@ yarn add expo OU npm install expo
 </h1>
 
 Depois digite:
-```bash
+```typescript
 yarn start OU npm start
 ```
-  <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/startmobile.png" />
     
 </h1>
@@ -106,42 +98,38 @@ yarn start OU npm start
 Que vai abrir o browser para visualizar os logs da aplicação, quais celulares disponíveis estão debugando, etc. 
   <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/logsbuilder.png" />
-    
 </h1>
 
 Quais celulares disponíveis estão debugando, etc.
-  <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/devices.png" />
-    
 </h1>
  
 Para listar emuladores podemos aplicar o comando:
-```bash
+```typescript
 emulator –list-avds
 ```
-  <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/emulators.png" />
-    
 </h1>
 
 
 E para iniciar um emulador:
-```bash
+```typescript
 emulator –avd Nome_Emulador
 ```
 
 O importante é o endereço abaixo que permite testarmos a aplicação:
-```bash
+```typescript
 exp://192.168.0.101:19000
 ```
 
 Para testar com o QR Code temos que instalar o app Expo cliente no celular:
 <h1 align="center">
     <img alt="Image" width="200" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/qrcode.png" />
-    
 </h1>
 
-```bash
+```typescript
 To run the app with live reloading, choose one of:
     -Scan the QR code above with the Expo app (Android) or the Camera app (iOS).
     -Press a for Android emulator, or w to run on web.
@@ -152,7 +140,6 @@ To run the app with live reloading, choose one of:
 Com este QR Code é possível passar para outras pessoas com o expo instalado para poderem avaliar seu aplicativo pronto:
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/qrothers.png" />
-    
 </h1>
 
 Para testar no emulador podemos ver o vídeo do link antes pra saber como instalar para React Native:
@@ -161,210 +148,177 @@ Para testar no emulador podemos ver o vídeo do link antes pra saber como instal
 O expo pode dar muitos problemas de configuração, tem limitações de proxy e Firewall, mas dá pra consultar alguns deles em:
 [expo-common-issues](https://github.com/Rocketseat/expo-common-issues)
 
-### Estruturando Landing Page
-
-Como podemos ver a estrutura do programa mobile e igual a da Web: JSX (Javascript + XML) e funções retornando Elementos gráficos com componentes utilizando os estados e propiedades. Porém estes elementos não são HTML puro e sim componentes pré-criados pela biblioteca do Native (StyleSheet, Text, View) e todos elementos tem display flex por padrão. 
+Como podemos ver a estrutura do programa mobile e igual a da Web: JSX (Javascript + XML) e funções retornando Elementos gráficos com componentes utilizando os estados e propiedades. Porém estes elementos não são HTML puro e sim componentes pré-criados pela biblioteca do Native (StyleSheet, Text, View) e todos elementos tem display flex por padrão. O css também não existe (classes, ids) e nem herança de estilos. Cria-se um estilo particular e identificado por elemento. Não há parte de animações, nem gradientes, grid tem que fazer na unha.
  <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/stylesmobile.png" />
-    
 </h1>
 
-### Estilizando Landing Page
-
-O css também não existe (classes, ids) e nem herança de estilos. Cria-se um estilo particular e identificado por elemento. Não há parte de animações, nem gradientes, grid tem que fazer na unha. A única exceção de herança de estilo é quando se coloca componentes Text aninhados como abaico:
+A única exceção de herança de estilo é quando se coloca componentes Text aninhados como abaico:
   <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/textstyle.png" />
-    
 </h1>
 
 Por padrão, o Native também não lê arquivos de imagem svg só png. Teria que instalar uma extensão. No mobile tem o conceito de densidade de pixels e temos que exportar as imagens em 3 tamanhos que o Native reconhece a resolução pelo nome ...2x, 3x, etc. Antes de existir o React, não era possível o Javascript reconhecer imagens. Para fazer a aplicação reconhecer arquivos png precisamos criar uma pasta @type em src com um arquivo index.d.ts com a seguinte declaração:
 declare module '*.png';
-  <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/modulepng.png" />
-    
 </h1>
 
 Crie uma pasta src e dentro dela a pasta pages. Dentro dessa pasta teremos as páginas igual o que foi feito na aplicação web. Comece criando a página/pasta Landing com os arquivos index.tsx e styles,ts (não mais css)
-  <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/indextsx.png" />
-    
 </h1>
 
 No arquivo principal App.tsx vamos prepara-lo para receber o componente Landing. Como não é possível “empilhar” os companentes Landing e StatusBar sem que haja alg envelopando-os, aqui podemos fazer de duas formas principais:
-  <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/viewfrag.png" />
-    
 </h1>
 
 A vantagem do Fragment é que não irá renderizar mais uma View, pois de Landing já está retornando outra View.
 
 Para instalar as fontes usadas no projeto Web (Archivo e Poppins) faça o seguinte comando:
-```bash
+```typescript
 expo install @expo-google-fonts/archivo @expo-google-fonts/poppins
 ```
-  <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/googlefonts.png" />
-    
 </h1>
 
 Após feito isso, na página App.tsx importe as fontes e o módulo AppLoading:
-```bash
+```typescript
 import { AppLoading } from 'expo'
 import { Archivo_400Regular, Archivo_700Bold, useFonts } from '@expo-google-fonts/archivo'
 import { Poppins_400Regular, Poppins_600SemiBold } from '@expo-google-fonts/poppins'
 ```
 Na mesma página, declare globalmente as variáveis e faça um condicional para verificar se as fontes foram carregadas:
-  <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/globlafonts.png" />
-    
 </h1>
 
 Por fim, é so utilizar nas StyleSheets de qualquer página.
-  <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/StyleSheets.png" />
-    
 </h1>
  
 Inicialmente, para criar os botões podemos utilizar o TouchableOpacity, importando do React Native.
 
-```bash
+```typescript
 import {View, Image, Text, TouchableOpacity} from 'react-native'
 ```
 
 E aplicando nos botões ficaria como abaixo. Repare que o style recebe um array de estilos, permitindo 2 estilos aproveitarem um estilo básico simulando a flexibilização de uma herança.
-   <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/buttonsstyle.png" />
-    
 </h1>
 
-## ROTA NO REACT NATIVE
-
-### Navegação da Landing Page
+### Rota no React Native
 
 Para navegar vamos instalar a biblioteca React Native digitando:
-```bash
+```typescript
 yarn add @react-navigation/native OU npm install @react-navigation/native
 ```
-   <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/react-navigation.png" />
-    
 </h1>
 
 
 Depois temos que instalar as dependências em relação ao expo:
-```bash
+```typescript
 expo install react-native-gesture-handler react-native-reanimated react-native-screens react-native-safe-area-context @react-native-community/masked-view
 ```
-   <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/gesture-handler.png" />
-    
 </h1>
 
 A 3 tipos principais de navegação React:
 
-- Em **Stack/Pilha**: A mais utilizada, que para cada clique ou uma ação de navegação, ela vai sendo salva em uma pilha, e as rotas são empilheiradas, você pode voltar sempre para o estado anterior. 
-- Em **BottomTabs**: Com um menu de abas na parte inferior da tela.
-- Em **Drawer**: Pelo menu hambúrguer.
+- Em Stack/Pilha: A mais utilizada, que para cada clique ou uma ação de navegação, ela vai sendo salva em uma pilha, e as rotas são empilheiradas, você pode voltar sempre para o estado anterior. 
+- Em BottomTabs: Com um menu de abas na parte inferior da tela.
+- Em Drawer: Pelo menu hambúrguer.
 
 Precisamos instalar então a navegação stack e bottomtabs:
 
-```bash
+```typescript
 yarn add @react-navigation/stack OU npm install @react-navigation/stack
 ```
-   <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/navigationstack.png" />
-    
 </h1>
 
-```bash
+```typescript
 yarn add @react-navigation/bottom-tabs
 ```
-   <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/bottom-tabs.png" />
-    
 </h1>
 
-### Navegação em abas
-
 Criamos então uma pasta routes dentro de src e criamos duas páginas AppStack.tsx e StudyTabs.tsx uma pra cada tipo de navegação. A AppStack.tsx conterá as chamadas das páginas sem Tabs Landing e GiveClasses e a página com as Tabs StudyTabs. E por fim, nosso AppStack tem retornar um NavigationContainer contendo as telas(Screen) conforme a documentação.
-   <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/telasScreen.png" />
-    
 </h1>
 
 A StudyTabs terá o direcionamento para duas páginas TeacherList (aba Proffys) e Favoritos. Na StudyTabs conterá o conteúdo e o visual (style.ts) das tabs.
 
-   <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/StudyTabs.png" />
-    
 </h1>
 
 Repare no módulo Ionicons que traz umas biblioteca de ícones padrão para celular.
 [ionicons](https://ionicons.com/)
-   <h1 align="center">
+<h1 align="center">
     <img alt="Image" width="500" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/ionicons.png" />
-    
 </h1>
 
 Poderia ter sido utilizado o icons do:
 [feathericons](https://feathericons.com/)
-   <h1 align="center">
+<h1 align="center">
     <img alt="Image"  width="500" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/feathericons.png" />
-    
 </h1>
 
 
 Qualquer deles pode ser acessado pela biblioteca do expo:
-```bash
+```typescript
 import { Ionicons } from '@expo/vector-icons'
 import { Feather } from '@expo/vector-icons';
 ```
 
-```bash
+```typescript
 <Ionicons name="ios-easel" size={20} color= '#fff'/>
 <Feather name="filter" size={20} color="#fff" />
 ```
 
 
 E que a estilização do tab tem ser feita pela propriedade tabBarOptions do Navigator.
-   <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/tabBarOptions.png" />
-    
 </h1>
-   <h1 align="center">
+
+<h1 align="center">
     <img alt="Image" width="500" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/proffysdispo.png" />
-    
 </h1
 
 As duas páginas devem conter conteúdo similar que irá ter o conteúdo (index.tsx) e o visual (style.ts) das páginas.
-   <h1 align="center">
+
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/favorites.png" />
-    
 </h1
 
 
 Com isso, já podemos navegar. Na página Landing import useNavigation da React Navigation:
 
-```bash
+```typescript
 import { useNavigation } from '@react-navigation/native'
 ```
 
 Crie as funções que serão associando aos botões de navegação e indique a rota:
-   <h1 align="center">
+<h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/landing.png" />
-    
 </h1
 
 Finalmente, atribua os métodos aos botões.
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Mobile/master/.github/lastbuttons.png" />
-    
 </h1
 
 
-
-- [Voltar a Aula 3](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-3-(05-08-2020):-Front-e-Back-End-Web)
-- [Continuar a Aula 5](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-5-(07-08-2020)---Finalizando-app-mobile)
-- [Voltar a Wiki Home](https://github.com/shyoutarou/NLW2_Web/wiki)
-    
