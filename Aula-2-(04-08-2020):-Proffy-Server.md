@@ -1,9 +1,37 @@
+<details>
+ <summary>Videos Youtube</summary>
+
+Trilha OmniStack
+- [Trilha OmniStack Aula 1](https://www.youtube.com/watch?v=AC7fGkJRYNw)
+- [Trilha OmniStack Aula 2](https://www.youtube.com/watch?v=TjUO72eAtog)
+- [Trilha OmniStack Aula 3](https://www.youtube.com/watch?v=ytVJxv0OPEA)
+
+</details>
+
+<details>
+ <summary>Wikis</summary>
+
+- [Aula 1](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-1-(03-08-2020):-Proffy-Web)
+- [Aula 2](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-2-(04-08-2020):-Proffy-Server)
+- [Aula 3](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-3-(05-08-2020):-Front-e-Back-End-Web)
+
+</details>
+
+<details>
+ <summary>GitHub Pages</summary>
+
+- [Web](https://shyoutarou.github.io/NLW2_Web/)
+- [Mobile](https://shyoutarou.github.io/NLW2_Mobile/)
+
+</details>
+
+
 ## FLUXO DESENVOLVIMENTO REACT
 
 É explicado o fluxo normal de aplicações, as funções Front e Back-End. A diferença do modelo MVC (carregava tudo a cada Refresh) e o modelo SPA (Single Page Application). Explicado que está se utilizando o Node.js pois permite utilizar a mesma linguagem, Typescript e React, para escrever o Front o Back e o mobile.
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/fluxo_react.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/fluxo_react.png" />
     
 </h1>
 
@@ -57,14 +85,14 @@ yarn init -y
 
 O parâmetro “-y” serve para pular as perguntas iniciais como nome e autor do projeto. Após isso abra o VS Code e foi criado a dependências da aplicação (packages.json)
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/dependencias.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/dependencias.png" />
     
 </h1>
 
 Crie uma pasta src e um arquivo server.ts
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/serverfile.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/serverfile.png" />
     
 </h1>
 
@@ -73,7 +101,7 @@ Abra um terminal no VS Code e instale a biblioteca typescript com o comando:
 yarn add typescript –D
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/addtypescript.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/addtypescript.png" />
     
 </h1>
 
@@ -83,14 +111,14 @@ Gere o arquivo de configuração do Typescript com o comando:
 yarn tsc –init
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/typescriptsonfig.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/typescriptsonfig.png" />
     
 </h1>
 
 
 Definimos a versão do ECMAScript para es2017 pois é a versão que o Node.js entende. Se fosse uma versão de browser como o IE teria que ser uma versão mais antiga. Instalamos a também a dependência:
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/addnodedev.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/addnodedev.png" />
     
 </h1>
 
@@ -99,7 +127,7 @@ Que executa o servidor Node, fazendo ele entender Typescript, e monitora se teve
 Para testar o serviço, altere o arquivo packages.json e crie uma seção scripts e no arquivo server.ts uma mensagem console.log genérica:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/testestart.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/testestart.png" />
     
 </h1>
 
@@ -108,7 +136,7 @@ Observe que esta configuração "start": "ts-node-dev src/server.ts" poderia ser
 yarn start OU npm start
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/runserver.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/runserver.png" />
     
 </h1>
 
@@ -130,14 +158,14 @@ No script do   iremos inserir algumas flags e ficará assim:
 Abaixo um comparativo das saídas de usando o flag respawn, exemplificando que ele continua rodando...
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/respawn.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/respawn.png" />
     
 </h1>
 
 Outro exemplo é que se alterar a saída, ele atualiza automaticamente:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/respawnupdate.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/respawnupdate.png" />
     
 </h1>
 
@@ -147,14 +175,14 @@ yarn add express
 yarn add express
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/addexporess.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/addexporess.png" />
     
 </h1>
 
 
 O express é micro-framework que traz algumas funcionalidades prontas que evitam ficar fazendo configurações. Ao importar o express no arquivo server.ts dá um erro de dependência já visto anteriormente
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/expresserror.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/expresserror.png" />
     
 </h1>
 
@@ -164,14 +192,14 @@ Quando estamos trabalhando com typescript, alguns pacotes adicionados são tamb�
 npm install @types/express –D
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/expresstypes.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/expresstypes.png" />
     
 </h1>
 
 
 Executando o método get acima, já temos a comunicação da aplicação mas os resultados não saem no navegador.
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/CannotGET.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/CannotGET.png" />
     
 </h1>
 
@@ -191,7 +219,7 @@ app.listen(3333);
 
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/start3333.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/start3333.png" />
     
 </h1>
 
@@ -215,20 +243,20 @@ app.get("/users", (request, response) =>{
 app.listen(3333);
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/startJSON.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/startJSON.png" />
     
 </h1>
 
 Para visualizarmos melhor os resultados podemos instalar um plugin no navegador Chrome, JSON Viewer:
 
 <h1 align="center">
-    <img alt=“Image” width="700" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/JSONViewer.png" />
+    <img alt="Image" width="700" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/JSONViewer.png" />
     
 </h1>
 
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/JSONViewerformat.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/JSONViewerformat.png" />
     
 </h1>
 
@@ -239,7 +267,7 @@ Cada endereço é uma rota (Ex.: http://localhost:3333/users ou http://localhost
 [Insonmnia](https://insomnia.rest/download/)
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/insomniacreate.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/insomniacreate.png" />
     
 </h1>
 
@@ -247,7 +275,7 @@ Cada endereço é uma rota (Ex.: http://localhost:3333/users ou http://localhost
 Depois criamos uma nova requisição CriarUsuario pelo método POST:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/userrequest.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/userrequest.png" />
     
 </h1>
 
@@ -255,12 +283,12 @@ Depois criamos uma nova requisição CriarUsuario pelo método POST:
 Depois de alterarmos o método de GET para POST conseguimos obter o resultado desejado:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/GETtoPOST.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/GETtoPOST.png" />
     
 </h1>
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/GETtoPOSTresult.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/GETtoPOSTresult.png" />
     
 </h1>
 
@@ -276,7 +304,7 @@ Depois de alterarmos o método de GET para POST conseguimos obter o resultado de
 Se colocarmos um request.body no método POST:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/RequestPOST.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/RequestPOST.png" />
     
 </h1>
 
@@ -284,7 +312,7 @@ Se colocarmos um request.body no método POST:
 E no Insomnia enviarmos um novo registro de usuário e colocamos método POST:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/createuserPOT.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/createuserPOT.png" />
     
 </h1>
 
@@ -295,12 +323,12 @@ app.use(express.json());
 ```
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/servermodule.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/servermodule.png" />
     
 </h1>
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/servermoduleresult.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/servermoduleresult.png" />
     
 </h1>
 
@@ -309,7 +337,7 @@ app.use(express.json());
 Se colocarmos um request.params no método DELETE:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routeparams.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routeparams.png" />
     
 </h1>
 
@@ -320,14 +348,14 @@ http://localhost:3333/users/1
 ```
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routeparamsdelete.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routeparamsdelete.png" />
     
 </h1>
 
 No terminal retorna
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routeparamsdeletereturn.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routeparamsdeletereturn.png" />
     
 </h1>
 
@@ -337,7 +365,7 @@ No terminal retorna
 Se colocarmos um request.query no método GET:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routequery.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routequery.png" />
     
 </h1>
 
@@ -348,14 +376,14 @@ http://localhost:3333/users?page=20&name=Bob
 ```
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routequeryinsomnia.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routequeryinsomnia.png" />
     
 </h1>
 
 No terminal retorna
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routequeryreturn.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routequeryreturn.png" />
     
 </h1>
 
@@ -369,7 +397,7 @@ No terminal retorna
 - Rota para listar o total de conexões realizadas
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/rotaconections.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/rotaconections.png" />
     
 </h1>
 
@@ -378,7 +406,7 @@ No terminal retorna
 - Armazenamento interno do Mobile dos Professores favoritos
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/rotazap.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/rotazap.png" />
     
 </h1>
 
@@ -387,7 +415,7 @@ No terminal retorna
 - Rota para criar uma aula;
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/rotacriarclass.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/rotacriarclass.png" />
     
 </h1>
 
@@ -395,7 +423,7 @@ No terminal retorna
     - Filtra por matéria, dia da semana e horário
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/rotalistarclass.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/rotalistarclass.png" />
     
 </h1>
 
@@ -411,14 +439,14 @@ yarn add knex sqlite3
 ```
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/addsqllite.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/addsqllite.png" />
     
 </h1>
 
 Adicione uma pasta dentro de src com um arquivo connections.ts:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/connetionsrtx.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/connetionsrtx.png" />
     
 </h1>
 
@@ -430,7 +458,7 @@ A função path.resolve é útil pois não precisamos colocar as barras do camin
 Como o knex só entende Javascript e não Typescript precisamos criar um arquivo na raiz do projeto chamado knexfile.ts:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/knexfilets.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/knexfilets.png" />
     
 </h1>
 
@@ -438,7 +466,7 @@ Como o knex só entende Javascript e não Typescript precisamos criar um arquivo
 Depois incluímos um script no arquivo packages.json, que faz o redirecionamento dos comando knex através do arquivo anterior. Para cada comando que a gente tiver necessidade de usar pelo Typescript, podemos declarar neste script.
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/knexredirect.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/knexredirect.png" />
     
 </h1>
 
@@ -451,7 +479,7 @@ Controlam as versões dentro do banco de dados, similar ao Git. Por isso que vam
 Poderíamos utilizar um comando knex que cria a Migrations tudo em Javascript (???), mas como estamos utilizando Typescript vamos cria-los manualmente. Primeiro, é interessante nomear os arquivos com número, pois isso definirá uma ordem de execução do Migrations. Crie uma pasta migrations dentro de database com os seguintes arquivos para gerar os objetos do DB:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/migrationsfiles.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/migrationsfiles.png" />
     
 </h1>
 
@@ -465,14 +493,14 @@ Rodando o comando adaptado para criar a tabela de usuários:
 yarn knex:migrate OU npx knex migrate:latest
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/knexmigration.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/knexmigration.png" />
     
 </h1>
 
 Para visualizar os dados gravados em database.sqlite precisamos instalar a Extensão abaixo. (OBS.: Essa extensão dá muitos problemas na hora de visualizar os dados e **tem que ficar dando RELOAD no VS Code e reiniciando o yarn start)**
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/sqlliteerrror.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/sqlliteerrror.png" />
     
 </h1>
 
@@ -480,7 +508,7 @@ Para visualizar os dados gravados em database.sqlite precisamos instalar a Exten
 Ao clicar com o botão direito no arquivo database.sqlite, podemos abrir uma nova janela com nossa conexão sqlite com a tabela gerada. As outras tabelas migrations são as que guardam o histórico de alterações desse BD. Se outro desenvolvedor executar o comando yarn knex:migrate executará só as migrações não executadas.
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/tableusers.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/tableusers.png" />
     
 </h1>
 
@@ -489,7 +517,7 @@ Se algo der errado, o mais fácil e deletar o arquivo database.sqlite e tentar g
 yarn knex:migrate OU npx knex migrate:latest
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/yarnmigrate.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/yarnmigrate.png" />
     
 </h1>
 
@@ -501,21 +529,21 @@ Por critério de organização iremos criar um arquivo routes.ts para retirar o 
 
 Como está em um arquivo separado utilizamos express.Router() (anteriormente as rotas eram construídas diretamente através de express). Isso possibilita as rotas serem chamadas e utilizadas em diversas partes do projeto. Para testar as alterações voltamos ao Insomnia e fazemos as seguintes alterações:
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/changeservertoroutes.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/changeservertoroutes.png" />
     
 </h1>
 
 
 Como está em um arquivo separado utilizamos express.Router() (anteriormente as rotas eram construídas diretamente através de express). Isso possibilita as rotas serem chamadas e utilizadas em diversas partes do projeto. Para testar as alterações voltamos ao Insomnia e fazemos as seguintes alterações:
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/testchanges.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/testchanges.png" />
     
 </h1>
 
 
 Ao enviar temos a resposta no terminal:
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/testchangesresult.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/testchangesresult.png" />
     
 </h1>
 
@@ -578,13 +606,13 @@ Agora alteramos os dados do objeto para cadastrar uma classe:
 Fazemos as alterações abaixo no arquivo routes.ts para testar a gravação n tabela users:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/insertusers.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/insertusers.png" />
     
 </h1>
 
 Para inserir classes o mesmo procedimentos, só temos que recuperar o user_id ao salvar um usuário:
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/insertclass.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/insertclass.png" />
     
 </h1>
 
@@ -593,7 +621,7 @@ Para habilitar as operações em transações e commit igual no SQL declaramos u
 const trx = await db.transaction();
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/transactions.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/transactions.png" />
     
 </h1>
 
@@ -602,7 +630,7 @@ E substituímos por toda ocorrência de db que havia antes. No final damos o com
 trx.commit();
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/commits.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/commits.png" />
     
 </h1>
 
@@ -630,41 +658,41 @@ catch (error)
 Foi feito um refatoramento de código, retirando tudo que estava em route.ts (que gravava no BD) e deixado somente o que é relativo a rotas neste arquivo. Repare que já foi adicionado a rota do método GET que será usado na página de filtragem.
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/listpage.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/listpage.png" />
     
 </h1>
 
 As partes de código de gravação e filtragem estão agora em outra pasta chamada controllers que segue o modelo MVC e que foi visto uma implementação similar quando vimos a parte de componentes anteriormente. Foi criado o arquivo ClassesController.ts e codificado um teste para página de filtro utilizando o método GET:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/classcontrolles.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/classcontrolles.png" />
     
 </h1>
 
 Para testar no Insomnia, crie o 3 parâmetros utilizados (week_day, subject, time) com o auxílio da interface e clique Enviar
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/tresparams.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/tresparams.png" />
     
 </h1>
 
 
 Se retornar o valor dos minutos no terminal está tudo OK:
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/minutes.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/minutes.png" />
     
 </h1>
 
 
 Adicionando a filtragem e retornando um objeto JSON:
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/filtragemJSON.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/filtragemJSON.png" />
     
 </h1>
 
 
 Testando no Insomnia:
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/filterInsomnia.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/filterInsomnia.png" />
     
 </h1>
 
@@ -674,7 +702,7 @@ Para finalizar, adicionamos o pacote cors, que permite que aplicações em ender
 yarn add cors
 ```
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/addcors.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/addcors.png" />
     
 </h1>
 
@@ -709,35 +737,35 @@ Para a criação de uma conexão, foi criado um arquivo ConnectionControler.ts e
 - Retorno: Código 201 de criação efetuada.
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/createconnections.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/createconnections.png" />
     
 </h1>
 
 E para pegarmos as conexões fazemos um count de todos os registros da tabela. No retorno é feito uma desestruturação dos da primeira posição do array:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/listconnections.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/listconnections.png" />
     
 </h1>
 
 No arquivo routes.ts incluímos a importação do ConnectionsController e adicionamos as novas rotas GET e outra POST.
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routesconnections.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/routesconnections.png" />
     
 </h1>
 
 Foi feita uma correção no arquivo de criação da tabela connections no campo da data de criação do registro:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/timestamp.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/timestamp.png" />
     
 </h1>
 
 No Insomnia foi dado uma dica de sempre criarmo pastas para separarmos em categorias os nossos Requests:
 
 <h1 align="center">
-    <img alt=“Image” src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/insomniafolders.png" />
+    <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/insomniafolders.png" />
     
 </h1>
 
