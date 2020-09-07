@@ -68,7 +68,7 @@ Voltamos ao projeto Front-End, na página Formulário de Cadastro da classe que 
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/cadastronull.png" />
-    <br>
+    
 </h1>
 
 Para renderizar condicionalmente essa informações no componente PageHeader temos duas sintaxe possíveis:
@@ -84,7 +84,7 @@ Crie na pasta componentes uma pasta input com os arquivos padrão index.tsx e st
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/HTMLAttributes.png" />
-    <br>
+    
 </h1>
 
 ### Estilizando página de cadastro
@@ -93,21 +93,21 @@ Depois recorte e cole a css do input que estava no css da página TeacheList no 
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/TeacheListstyle.png" />
-    <br>
+    
 </h1>
 
 Importando o componente e substituindo os input da página TeacherList.tsx:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/TeacheListform.png" />
-    <br>
+    
 </h1>
 
 Testando a herança do componente:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/filtertest.png" />
-    <br>
+    
 </h1>
 
 ### TextArea e Caixa de Seleção
@@ -120,40 +120,40 @@ O TextArea teve pequenas mudanças de estilo em relação ao componente Input.
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/textararcompo.png" />
-    <br>
+    
 </h1>
 
 A caixa de seleção poderia ser estilizada usando uma biblioteca externa como o React-Select (https://react-select.com/home):
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/reactselect.png" />
-    <br>
+    
 </h1>
 
 Para criar os items da caixa de seleção siga o exemplo abaixo no arquivo index.tsx do componente Select
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/combobox.png" />
-    <br>
+    
 </h1>
 
 E na págima TeacherForm.tsx:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/comboboxitens.png" />
-    <br>
+    
 </h1>
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/comboboxitenstest.png" />
-    <br>
+    
 </h1>
 
 Porém no Inspect >> Console indica que houve erro:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/comboxerror.png" />
-    <br>
+    
 </h1>
 
 Isso por que não colocamos o key, que deve ser único para o primeiro elemento da lista. Ajuda o React a identificar os elementos na hora de listar na tela. Foi incluído também um option default.
@@ -180,7 +180,7 @@ No Javascript, para colocar elementos iterativos repetitivos, tinha que inserir 
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/horarios.png" />
-    <br>
+    
 </h1>
 
 No React, só precisamos iterar por um array. Porém, o React não fará isso automaticamente por padrão, mas pelo conceito de estados:
@@ -195,21 +195,21 @@ Repare que sempre que usarmos map na tela, tem que setar a propriedade key.
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/propkey.png" />
-    <br>
+    
 </h1>
 
 Sempre que adicionarmos novos itens, um problema de key no mapa acontece, pois o índice inicial 0 é repetitdo para cada elemento incluso. 
 
 <h1 align="center">
     <img alt="Image" src=".github/comboerroragain.png" />
-    <br>
+    
 </h1>
 
 Para resolver isso, setamos o key para o index, que é incremental a cada elemento criado:
 
 <h1 align="center">
     <img alt="Image" src=".github/keyindex.png" />
-    <br>
+    
 </h1>
 
 
@@ -217,7 +217,7 @@ Para resolver isso, setamos o key para o index, que é incremental a cada elemen
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/usestate.png" />
-    <br>
+    
 </h1>
 
 As variáveis depois que criadas pelo React pelo conceito de estado são imutáveis, por isso foi colocado este formato:
@@ -236,14 +236,14 @@ Para recuperar o valor selecionado da caixa de seleção, precisamos atribuir o 
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/onchangestate.png" />
-    <br>
+    
 </h1>
 
 A função utilizada ficará como a seguir:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/setschedule.png" />
-    <br>
+    
 </h1>
 
 Que tem o seguinte funcionamento:
@@ -265,7 +265,7 @@ Irá fazer a comparação if (index === position) e, sendo 0 === 0, retorna um o
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/inserthorario.png" />
-    <br>
+    
 </h1>
 
 ## INTEGRANDO BACK E FRONT
@@ -278,14 +278,14 @@ yarn start
 ```
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/yarnstartcad.png" />
-    <br>
+    
 </h1>
 
 Às vezes, dá erro ao carregar e não reconhecer o cors e tem que reinstalar. Para confirmar que está funcionando vá ao Insomnia e teste em qualquer dos métodos criado anteriormente:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/insomniatest.png" />
-    <br>
+    
 </h1>
 
 Precisamos instalar outra biblioteca que facilita o consumo de API externas pela aplicação. Quase todo projeto precisa fazer interface com uma API REST em algum estágio. Axios é um cliente HTTP leve baseado no serviço $ http em Angular.js v1.x e semelhante à API Fetch.
@@ -296,33 +296,33 @@ yarn add axios
 ```
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/addaxios.png" />
-    <br>
+    
 </h1>
 
 Criamos uma nova pasta services com um arquivo api.tx com o seguinte código:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/servicefolder.png" />
-    <br>
+    
 </h1>
 
 Obrigatório colocar o URL de baseURL em maiúsculas e indicar a base do endereço. Vamos adicionar as informações primeiro na página Landing, vamos precisar novamente utilizar dos Estados. Para facilitar a inclusão das referências é possível teclar Crtl + . (ponto):
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/baseURL.png" />
-    <br>
+    
 </h1>
  
 Se quiser que o useEffect atualizasse os valores a cada mudança e não apenas no carregamento da página, teríamos que criar uma variável inclui-la no “Array de Dependências”. Se a variável alterar indica a função quando deve ser executada. O useEffect utiliza o método GET para obter os dados, e se colocássemos um console.log na função poderíamos analisar o retorno:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/useEffectGET.png" />
-    <br>
+    
 </h1>
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/connections.png" />
-    <br>
+    
 </h1>
 
 ### Cadastro de novas aulas
@@ -331,42 +331,42 @@ Na página de TeacherForm.tsx vamos adicionar nossas variáveis de Estado e inic
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/statevariables.png" />
-    <br>
+    
 </h1>
 
 Depois relacionamos com o campo e adicionamos o método Onchange:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/inputname.png" />
-    <br>
+    
 </h1>
 
 A seguir, envolvemos todo o código do formulário com uma tag form e trocamos o tipo do botão para submit
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/tagform.png" />
-    <br>
+    
 </h1>
  
 Criamos o método handleCreateClass e para testa-lo emitimos um console.log com os dados da tela. O parâmetro e: FormEvent é necessário pois como a função está fora do HTML, precisamos dessa classe do React para especificar o tipo dos argumentos. O e.preventDefalt é colocado para interromper o POST de direcionamento da página que é o comportamento padrão do botão submit.
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/preventDefalt.png" />
-    <br>
+    
 </h1>
  
 Ao clicar o botão deve voltar os dados:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/returndata.png" />
-    <br>
+    
 </h1>
 
 Quando os dados estiverem retornando, podemos alterar a função para gravar a aula:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/createclass.png" />
-    <br>
+    
 </h1>
 
 
@@ -374,7 +374,7 @@ E verifique se está gravando com o Insomnia e o Request List Classes
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/requestlistclass.png" />
-    <br>
+    
 </h1>
 
 Para redirecionarmos a página inicial depois de completar o cadastro, precisamos importar o módulo history:
@@ -391,7 +391,7 @@ const history = useHistory();
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/usehistory.png" />
-    <br>
+    
 </h1>
 
 ### Listagem de professores
@@ -400,40 +400,40 @@ A parte de filtragem é feita da mesma forma que foi feito do POST do formulári
 
 <h1 align="center">
     <img alt="Image" width="600" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/listhardcode.png" />
-    <br>
+    
 </h1>
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/teachritems.png" />
-    <br>
+    
 </h1>
 
 Para isso precisamos primeiro alterar o componente TeacherItem criando a interface para passar os dados na tela. E também criamos outra interface para definir um objeto, já que as informações que iremos passar não são de tipo primitivo:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/interfaceteacher.png" />
-    <br>
+    
 </h1>
 
 Lembra-se quando criamos uma interface e precisamos passar os dados, devemos chamar o React.FC é uma abreviação de React.FuncionalComponent, mesma coisa que foi feito no input. E substituímos os campos.
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/FuncionalComponent.png" />
-    <br>
+    
 </h1>
 
 Por fim, alteramos a página TeacherList.tsx para ficar assim:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/TeacherListcompo.png" />
-    <br>
+    
 </h1>
 
 Ao realizar a filtragem:
 
 <h1 align="center">
     <img alt="Image" width="500" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/teacherfilter.png" />
-    <br>
+    
 </h1>
 
 Por fim, temos que ativar o botão de contato do Whatsapp que utilizará o procedimento “Como usar a conversa em um clique”
@@ -452,7 +452,7 @@ Ao clicar no botão:
 
 <h1 align="center">
     <img alt="Image" src="https://raw.githubusercontent.com/shyoutarou/NLW2_Web/master/.github/directlionk.png" />
-    <br>
+    
 </h1>
 
 - [Voltar a Aula 2](https://github.com/shyoutarou/NLW2_Web/wiki/Aula-2-(04-08-2020):-Proffy-Server)
